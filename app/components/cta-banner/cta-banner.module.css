@@ -1,0 +1,72 @@
+.banner {
+  padding: 6rem 0;
+  background-color: var(--color-primary-dark);
+  text-align: center;
+}
+
+.container {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.dividerLine {
+  display: block;
+  width: 48px;
+  height: 1px;
+  background-color: var(--color-accent);
+}
+
+.dividerDot {
+  color: var(--color-accent);
+  font-size: 8px;
+  line-height: 1;
+}
+
+.title {
+  font-family: var(--family-display);
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: 700;
+  color: var(--color-white);
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.6);
+  line-height: 1.7;
+  margin-bottom: 2.5rem;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.875rem 2.5rem;
+  background-color: var(--color-accent);
+  color: var(--color-white);
+  font-family: var(--family-body);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: 1.5px solid var(--color-accent);
+  border-radius: var(--radius-sm);
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.button:hover {
+  background-color: transparent;
+  color: var(--color-accent);
+}

@@ -1,0 +1,77 @@
+.header {
+  margin-bottom: 3.5rem;
+}
+
+.header.center {
+  text-align: center;
+}
+
+.header.left {
+  text-align: left;
+}
+
+.label {
+  display: inline-block;
+  font-family: var(--family-body);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: 0.75rem;
+}
+
+.title {
+  font-family: var(--family-display);
+  font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+  font-weight: 700;
+  color: var(--color-primary);
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.dark .title {
+  color: var(--color-white);
+}
+
+.ornament {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.center .ornament {
+  justify-content: center;
+}
+
+.ornamentLine {
+  display: block;
+  width: 48px;
+  height: 1px;
+  background-color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.ornamentDiamond {
+  color: var(--color-accent);
+  font-size: 8px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.subtitle {
+  font-size: 1.0625rem;
+  color: var(--color-text-muted);
+  max-width: 600px;
+  line-height: 1.7;
+}
+
+.dark .subtitle {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.center .subtitle {
+  margin-left: auto;
+  margin-right: auto;
+}

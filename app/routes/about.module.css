@@ -1,0 +1,152 @@
+.section {
+  padding: 5.5rem 0;
+  background-color: var(--color-white);
+}
+
+.sectionAlt {
+  background-color: var(--color-bg);
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.twoCol {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.textBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.bodyText {
+  font-size: 1rem;
+  color: var(--color-text-muted);
+  line-height: 1.8;
+}
+
+.logoDisplay {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background-color: var(--color-bg);
+  border: 1.5px solid var(--color-border);
+}
+
+.logoImage {
+  max-width: 280px;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.visionQuote {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+
+.quoteAccent {
+  width: 4px;
+  background-color: var(--color-accent);
+  border-radius: 2px;
+  align-self: stretch;
+  flex-shrink: 0;
+}
+
+.visionText {
+  font-family: var(--family-display);
+  font-size: 1.25rem;
+  font-style: italic;
+  color: var(--color-primary);
+  line-height: 1.65;
+}
+
+.approachGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.approachItem {
+  padding: 2rem 2rem 2.25rem;
+  border: 1.5px solid var(--color-border);
+  background-color: var(--color-white);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.approachNumber {
+  font-family: var(--family-display);
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: rgba(184, 134, 11, 0.25);
+  line-height: 1;
+}
+
+.approachTitle {
+  font-family: var(--family-display);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.approachText {
+  font-size: 0.9375rem;
+  color: var(--color-text-muted);
+  line-height: 1.7;
+}
+
+.differencesGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.differenceCard {
+  padding: 2rem;
+  border: 1.5px solid var(--color-border);
+  background-color: var(--color-white);
+  border-left: 3px solid var(--color-accent);
+}
+
+.differenceTitle {
+  font-family: var(--family-display);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  margin-bottom: 0.75rem;
+}
+
+.differenceText {
+  font-size: 0.9375rem;
+  color: var(--color-text-muted);
+  line-height: 1.7;
+}
+
+@media (max-width: 860px) {
+  .twoCol,
+  .approachGrid,
+  .differencesGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .visionQuote {
+    flex-direction: column;
+  }
+
+  .quoteAccent {
+    width: 48px;
+    height: 4px;
+    align-self: auto;
+  }
+}

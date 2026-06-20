@@ -1,0 +1,81 @@
+.section {
+  padding: 6rem 0;
+  background-color: var(--color-primary);
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.5px;
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1.5px solid rgba(255, 255, 255, 0.08);
+}
+
+.langCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 2.25rem 1.5rem;
+  background-color: var(--color-primary);
+  transition: background-color 0.25s;
+}
+
+.langCard:hover {
+  background-color: var(--color-primary-dark);
+}
+
+.flag {
+  font-size: 2.25rem;
+  margin-bottom: 0.875rem;
+  line-height: 1;
+}
+
+.divider {
+  width: 24px;
+  height: 1px;
+  background-color: var(--color-accent);
+  margin-bottom: 0.875rem;
+  flex-shrink: 0;
+}
+
+.langName {
+  font-family: var(--family-display);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--color-white);
+  margin-bottom: 0.25rem;
+}
+
+.nativeName {
+  font-family: var(--family-body);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  color: var(--color-accent);
+  margin-bottom: 0.75rem;
+}
+
+.description {
+  font-size: 0.8125rem;
+  color: rgba(255, 255, 255, 0.5);
+  line-height: 1.6;
+}
+
+@media (max-width: 860px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 540px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
